@@ -89,7 +89,7 @@ h2{font-size:30px;color:var(--wine);margin-bottom:6px}.sub{font-size:12px;letter
 <div id="ov"><div class="fx" id="o1" style="left:-40px;top:6%"></div><div class="fx" id="o2" style="right:-40px;bottom:6%"></div>
  <div id="sc3"><div class="bk" id="bk"><div class="pg"></div><div class="cv" id="cv"><div class="fr"><div class="e">ॐ</div><div class="pf" style="font-size:20px">Rishi &amp; Nandini</div><div style="font-size:11px;letter-spacing:.2em">WEDDING INVITATION</div></div><div class="bkf"></div></div></div></div>
  <div id="ld"></div><div id="tap" style="display:none">Tap the book to open</div></div>
-
+<audio id="bgMusic" src="song.mp3" loop preload="auto"></audio>
 <main>
 <section id="p1" class="off"><div class="med">ॐ</div>
  <div class="sm">Together with their families</div>
@@ -124,6 +124,16 @@ h2{font-size:30px;color:var(--wine);margin-bottom:6px}.sub{font-size:12px;letter
 <section id="end"><div class="med rv" style="margin:0 auto 14px">ॐ</div><h2 class="rv" style="font-size:28px">We can’t wait to celebrate with you</h2>
  <p class="rv" style="font-size:13px;line-height:1.8;margin-top:12px">With love,<br>The Niranjan &amp; Patel families<br>Madhukar &amp; Laxmi Niranjan · Rajeev &amp; Vineeta Patel</p><p class="pf rv gold" style="font-size:22px;margin-top:16px">#RishiniForever</p></section>
 </main>
+<script>
+  const bgMusic = document.getElementById('bgMusic');
+  const startAudio = () => {
+    bgMusic.play().catch(() => {});
+    document.removeEventListener('click', startAudio);
+    document.removeEventListener('touchstart', startAudio);
+  };
+  document.addEventListener('click', startAudio);
+  document.addEventListener('touchstart', startAudio);
+</script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const IMG={8:"8.jpg",9:"9.jpg",10:"10.jpg",11:"11.jpg",12:"12.jpg",13:"13.jpg"};
