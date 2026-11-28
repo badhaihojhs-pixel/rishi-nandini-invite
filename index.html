@@ -126,7 +126,7 @@ h2{font-size:30px;color:var(--wine);margin-bottom:6px}.sub{font-size:12px;letter
 </main>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const IMG={8:"photos/8.jpg",9:"photos/9.jpg",10:"photos/10.jpg",11:"photos/11.jpg",12:"photos/12.jpg",13:"photos/13.jpg"};
+const IMG={8:"8.jpg",9:"9.jpg",10:"10.jpg",11:"11.jpg",12:"12.jpg",13:"13.jpg"};
 /* roses rendered once to images */
 function rose(sz,h){const c=document.createElement('canvas');c.width=c.height=sz;const x=c.getContext('2d'),m=sz/2;
  x.shadowColor='#0004';x.shadowBlur=sz/30;
@@ -187,7 +187,7 @@ function cdn(){let s=Math.max(0,Math.floor((T-Date.now())/1000)),d=Math.floor(s/
 /* copy */
 $('#cp').onclick=async()=>{const t='Shree Laxmi Garden, Near Pramod Petrol Pump, Civil Lines, Jhansi, Uttar Pradesh 284001';try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(_){}a.remove()}$('#cp').textContent='Copied ✓';setTimeout(()=>$('#cp').textContent='Copy address',2000)};
 /* loader + book */
-let opened=false,mok=false;const au=new Audio('music/song.mp3');au.loop=true;au.volume=0;au.preload='auto';
+let opened=false,mok=false;const au=new Audio('song.mp3');au.loop=true;au.volume=0;au.preload='auto';
 const mw=new Promise(r=>{au.addEventListener('canplaythrough',()=>{mok=true;$('#mus').style.display='inline-block';$('#ours').style.display='none';r()},{once:true});au.addEventListener('error',r);setTimeout(r,5000);au.load()});
 function fade(){let v=0;const f=setInterval(()=>{v=Math.min(.5,v+.02);au.volume=v;if(v>=.5)clearInterval(f)},120)}
 $('#mus').onclick=()=>{if(au.paused){au.play();fade()}else au.pause()};
