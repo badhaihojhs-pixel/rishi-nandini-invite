@@ -136,7 +136,7 @@ h2{font-size:30px;color:var(--wine);margin-bottom:6px}.sub{font-size:12px;letter
 </script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const IMG={8:"8.jpg",9:"9.jpg",10:"10.jpg",11:"11.jpg",12:"12.jpg",13:"13.jpg"};
+const IMG={8:"8.jpg",9:"9.jpg",14:"14.jpg",10:"10.jpg",11:"11.jpg",12:"12.jpg",7:"7.jpg",13:"13.jpg"};
 /* roses rendered once to images */
 function rose(sz,h){const c=document.createElement('canvas');c.width=c.height=sz;const x=c.getContext('2d'),m=sz/2;
  x.shadowColor='#0004';x.shadowBlur=sz/30;
@@ -157,11 +157,11 @@ function str(left,n,d){const s=document.createElement('div');s.className='mg';s.
 const F=[
 ["🪔","Ganesh Pujan & Tel","Wed, 17 Feb 2027","10:00 AM","Home Residence, 557 Outside Khanderao Gate, Behind Chanda Hotel, Jhansi",8,"50% 20%","Traditional","#e8d8b8","Beige"],
 ["🌼","Haldi","Thu, 18 Feb 2027","11:00 AM","Shree Laxmi Garden",9,"50% 0%","Wear yellow","#f2c230","Lavender or yellow"],
-["🌿","Mehendi & Mandap","Thu, 18 Feb 2027","11:00 AM","Shree Laxmi Garden",9,"50% 48%","Wear green","#5f9c5a","Custom / any"],
+["🌿","Mehendi & Mandap","Thu, 18 Feb 2027","11:00 AM","Shree Laxmi Garden",14,"50% 48%","Wear green","#5f9c5a","Custom / any"],
 ["💃","Sangeet & Engagement","Thu, 18 Feb 2027","7:00 PM","Shree Laxmi Garden",10,"50% 40%","Indo-western","#9a5fb0","Purple & pink"],
 ["🔥","Mangal Pherey","Fri, 19 Feb 2027","11:00 AM onwards","Shree Laxmi Garden",11,"50% 30%","Ethnics","linear-gradient(135deg,#c43b52,#c9a24b)","Custom / any"],
 ["🐎","Baraat","Fri, 19 Feb 2027","7:30 PM","Departs Sita Hotel → Shree Laxmi Garden",12,"50% 12%","Ethnics","#b3202f","Red & gold"],
-["✨","Reception","Fri, 19 Feb 2027","7:30 PM onwards","Shree Laxmi Garden",12,"50% 70%"],
+["✨","Reception","Fri, 19 Feb 2027","7:30 PM onwards","Shree Laxmi Garden",7,"50% 70%"],
 ["🏠","Bahu Aagman","Sat, 20 Feb 2027","9:00 AM onwards","Home Residence, 557 Outside Khanderao Gate, Behind Chanda Hotel, Jhansi",13,"50% 20%"]];
 const car=$('#car'),dots=$('#dots');let cur=0;
 F.forEach(f=>{const d=document.createElement('div');d.className='cd';d.innerHTML=`<div class="im" style="background-image:url(${IMG[f[5]]});background-position:${f[6]}"></div><span class="ic">${f[0]}</span><div class="bd"><h3 class="pf">${f[1]}</h3><div class="row">📅 <b>${f[2]}</b></div><div class="row">⏰ ${f[3]}</div><div class="row">📍 ${f[4]}</div>${f[7]?`<div class="row" style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--gold)">👗 ${f[7]} · <span class="sw" style="background:${f[8]}"></span>${f[9]}</div>`:''}</div>`;car.appendChild(d);dots.appendChild(document.createElement('i'))});
